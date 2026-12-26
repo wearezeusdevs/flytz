@@ -1,0 +1,17 @@
+Flytz
+Copyright (c) 2026 Zeus. Tous droits réservés.
+
+Tu peux télécharger Flytz gratuitement, l'installer et l'utiliser pour jouer. Tu peux publier des captures, des vidéos
+et des liens vers la page officielle de téléchargement.
+
+Sans accord écrit de Zeus, il est interdit de vendre Flytz, de le redistribuer, modifié ou non, ou de le présenter
+comme ton propre travail.
+
+Cette licence couvre seulement le code, le logo et les créations originales de Flytz. Les éléments tiers gardent leur
+propre licence, listée dans LICENCES-TIERCES.md, et les droits qu'elle te donne. En particulier, le pack de ressources
+Flytz PvP basé sur CozyUI+ reste sous GPL 3.0 : tu peux le copier, le modifier et le partager selon cette licence, sauf
+les textures PainPVP, qui ont la leur.
+
+FLYTZ EST FOURNI « EN L'ÉTAT », SANS AUCUNE GARANTIE, DANS LES LIMITES PERMISES PAR LA LOI.
+
+Flytz n'est pas un produit officiel Minecraft. Il n'est ni approuvé par Mojang ou Microsoft, ni associé à eux.

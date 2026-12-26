@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flytz : un launcher et un mod client pour Minecraft: Java Edition</title>
+<meta name="description" content="Flytz est un launcher Windows et macOS avec un mod client Fabric pour Minecraft: Java Edition. Connexion Microsoft officielle, aucune triche.">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="download.js" defer></script>
+</head>
+<body>
+<header><div class="wrap"><img src="img/icon.png" alt="" width="36" height="36"><strong>Flytz</strong><a href="index.html" lang="en" hreflang="en">English</a></div></header>
+<main class="wrap">
+<h1>Un launcher et un mod client pour Minecraft: Java Edition</h1>
+<p class="lead">Flytz installe le jeu, gère les mods et ajoute un HUD personnalisable, des points de repère et des cosmétiques. Tu joues avec le compte Microsoft qui possède ton jeu.</p>
+<div class="downloads" hidden>
+<a class="button" data-file="Flytz-Setup-2.12.0.exe">Télécharger pour Windows</a>
+<a class="button second" data-file="Flytz-2.12.0-mac.zip">Télécharger pour Mac</a>
+<p>Version 2.12.0. <a data-file="Flytz-2.12.0-windows.zip">Version Windows sans installation</a></p>
+</div>
+<p class="status">Les téléchargements ne sont pas encore en ligne.</p>
+<img class="shot" src="img/launcher.webp" width="1184" height="761" alt="Accueil du launcher Flytz">
+<section>
+<h2>Le launcher</h2>
+<p>Java est inclus sous Windows. Sur Mac, Flytz l’installe à la première ouverture.</p>
+<ul>
+  <li>Installe les versions officielles de Minecraft depuis les serveurs de Mojang. Le mod Flytz vise Minecraft 1.21.11.</li>
+  <li>Demande comment tu veux jouer, Performance, Confort ou Beauté, puis prépare les réglages vidéo, les mods et les packs qui vont avec.</li>
+  <li>Cherche sur Modrinth et CurseForge, puis installe les mods dans le dossier de l’installation choisie. CurseForge exige une clé personnelle gratuite.</li>
+  <li>Garde plusieurs comptes Microsoft et passe de l’un à l’autre.</li>
+</ul>
+<div class="pair">
+<figure><img class="shot" src="img/mods.webp" width="1184" height="761" alt="Recherche de mods" loading="lazy"><figcaption>Recherche de mods</figcaption></figure>
+<figure><img class="shot" src="img/wardrobe.webp" width="1184" height="761" alt="Garde-robe, avec un aperçu en 3D de ta tenue" loading="lazy"><figcaption>Garde-robe, avec un aperçu en 3D de ta tenue</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>En jeu</h2>
+<p>Le mod Fabric ajoute des modules à activer un par un. Les éléments du HUD se déplacent et se redimensionnent.</p>
+<ul>
+  <li>HUD : FPS, touches, coordonnées, armure, effets de potion, direction et plus.</li>
+  <li>Points de repère enregistrés par monde et par serveur.</li>
+  <li>Profils prêts à jouer : PvP, Faction, BedWars, Survie et Créatif.</li>
+  <li>Capes, ailes, coiffes, pets, emotes et traînées. Tu es seul à les voir. Certains se débloquent avec le temps de jeu, aucun n’est vendu.</li>
+</ul>
+<div class="pair">
+<figure><img class="shot" src="img/title.webp" width="1280" height="720" alt="Écran titre" loading="lazy"><figcaption>Écran titre</figcaption></figure>
+<figure><img class="shot" src="img/menu.webp" width="1280" height="720" alt="Menu des modules, dans une fenêtre à déplacer et redimensionner" loading="lazy"><figcaption>Menu des modules, dans une fenêtre à déplacer et redimensionner</figcaption></figure>
+</div>
+<div class="wide"><figure><img class="shot" src="img/hud.webp" width="1280" height="672" alt="HUD dans un monde" loading="lazy"><figcaption>HUD dans un monde</figcaption></figure></div>
+</section>
+<section>
+<h2>Première ouverture</h2>
+<ul>
+  <li><strong>Windows :</strong> ouvre l’installateur. L’application n’est pas signée, SmartScreen peut donc afficher un avertissement. Choisis « Informations complémentaires », puis « Exécuter quand même » seulement si le fichier vient de cette page.</li>
+  <li><strong>Mac :</strong> il faut macOS 11 ou plus récent, puce Apple ou Intel. L’application n’est pas signée par Apple. La notice de l’archive explique la première ouverture.</li>
+</ul>
+</section>
+<section>
+<h2>Jeu loyal</h2>
+<p>Flytz ne contient aucune triche et ne contourne pas les systèmes anti-triche. Certains serveurs limitent les HUD, le zoom ou la course automatique : vérifie leur règlement.</p>
+</section>
+<section id="privacy">
+<h2>Connexion et vie privée</h2>
+<p>La connexion se fait sur la page de Microsoft, dans ton navigateur. Flytz ne voit jamais ton mot de passe. Un compte qui ne possède pas Minecraft: Java Edition ne peut pas lancer le jeu, et il n’y a pas de mode hors ligne.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Élément</th><th scope="col">Ce que fait Flytz</th></tr></thead>
+<tbody>
+<tr><th scope="row">Connexion</th><td>Flux OAuth 2.0 de Microsoft avec code d’autorisation et PKCE, puis Xbox Live et <code>api.minecraftservices.com</code></td></tr>
+<tr><th scope="row">Profil lu</th><td>Pseudo Minecraft, UUID, skin et identifiant Xbox nécessaire au lancement du jeu</td></tr>
+<tr><th scope="row">Jetons de session</th><td>Chiffrés sur ton ordinateur avec Windows DPAPI, ou avec une clé gardée dans le Trousseau de macOS. Ils ne sont envoyés qu’aux services Microsoft, Xbox et Minecraft.</td></tr>
+<tr><th scope="row">Serveurs Flytz</th><td>Aucun. Flytz n’a pas de serveur et ne collecte aucune donnée d’utilisation.</td></tr>
+<tr><th scope="row">Tes données</th><td>Gardées sur ton ordinateur dans <code>%APPDATA%\.flytz</code>, ou <code>~/Library/Application Support/.flytz</code> sur Mac. Retirer un compte dans le launcher supprime ses jetons.</td></tr>
+</tbody></table></div>
+</section>
+</main>
+<footer><div class="wrap"><p><strong>FLYTZ N’EST PAS UN PRODUIT MINECRAFT OFFICIEL. IL N’EST NI APPROUVÉ PAR MOJANG OU MICROSOFT, NI ASSOCIÉ À EUX.</strong></p><p>Minecraft est une marque de Microsoft. Les mods visibles sur les captures appartiennent à leurs auteurs. Police : DM Sans, SIL Open Font License 1.1.</p></div></footer>
+</body>
+</html>

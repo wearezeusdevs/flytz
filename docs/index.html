@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flytz: a launcher and client mod for Minecraft: Java Edition</title>
+<meta name="description" content="Flytz is a Windows and macOS launcher and Fabric client mod for Minecraft: Java Edition. Official Microsoft sign-in, no cheats.">
+<link rel="alternate" hreflang="fr" href="fr.html">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="download.js" defer></script>
+</head>
+<body>
+<header><div class="wrap"><img src="img/icon.png" alt="" width="36" height="36"><strong>Flytz</strong><a href="fr.html" lang="fr" hreflang="fr">Français</a></div></header>
+<main class="wrap">
+<h1>A launcher and client mod for Minecraft: Java Edition</h1>
+<p class="lead">Flytz installs the game, manages mods and adds a customizable HUD, waypoints and cosmetics. You play with the Microsoft account that owns your game.</p>
+<div class="downloads" hidden>
+<a class="button" data-file="Flytz-Setup-2.12.0.exe">Download for Windows</a>
+<a class="button second" data-file="Flytz-2.12.0-mac.zip">Download for Mac</a>
+<p>Version 2.12.0, interface in French. <a data-file="Flytz-2.12.0-windows.zip">Windows version without installation</a></p>
+</div>
+<p class="status">The downloads are not online yet.</p>
+<img class="shot" src="img/launcher.webp" width="1184" height="761" alt="Flytz launcher home screen">
+<section>
+<h2>The launcher</h2>
+<p>Java is included on Windows. On a Mac, Flytz installs it the first time you open the app.</p>
+<ul>
+  <li>Installs official Minecraft versions from Mojang’s servers. The Flytz mod targets Minecraft 1.21.11.</li>
+  <li>Asks how you want to play, Performance, Comfort or Beauty, then sets up the video settings, mods and packs to match.</li>
+  <li>Searches Modrinth and CurseForge, then installs mods in the folder of the chosen installation. CurseForge requires a free personal key.</li>
+  <li>Keeps several Microsoft accounts and switches between them.</li>
+</ul>
+<div class="pair">
+<figure><img class="shot" src="img/mods.webp" width="1184" height="761" alt="Mod search" loading="lazy"><figcaption>Mod search</figcaption></figure>
+<figure><img class="shot" src="img/wardrobe.webp" width="1184" height="761" alt="Wardrobe, with a 3D preview of your outfit" loading="lazy"><figcaption>Wardrobe, with a 3D preview of your outfit</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>In the game</h2>
+<p>The Fabric mod adds modules that you switch on or off one by one. HUD elements can be moved and resized.</p>
+<ul>
+  <li>HUD: FPS, keystrokes, coordinates, armor, potion effects, direction and more.</li>
+  <li>Waypoints saved for each world and server.</li>
+  <li>Ready-made profiles for PvP, Faction, BedWars, Survival and Creative.</li>
+  <li>Capes, wings, hats, pets, emotes and trails. Only you can see them. Some are unlocked with play time, none are sold.</li>
+</ul>
+<div class="pair">
+<figure><img class="shot" src="img/title.webp" width="1280" height="720" alt="Title screen" loading="lazy"><figcaption>Title screen</figcaption></figure>
+<figure><img class="shot" src="img/menu.webp" width="1280" height="720" alt="Module menu, in a window you can move and resize" loading="lazy"><figcaption>Module menu, in a window you can move and resize</figcaption></figure>
+</div>
+<div class="wide"><figure><img class="shot" src="img/hud.webp" width="1280" height="672" alt="HUD in a world" loading="lazy"><figcaption>HUD in a world</figcaption></figure></div>
+</section>
+<section>
+<h2>First launch</h2>
+<ul>
+  <li><strong>Windows:</strong> open the installer. The app is not signed, so SmartScreen may show a warning. Choose “More info”, then “Run anyway” only if you downloaded the file from this page.</li>
+  <li><strong>Mac:</strong> requires macOS 11 or later, Apple or Intel chip. The app is not signed by Apple. The note in the archive explains how to open it the first time.</li>
+</ul>
+</section>
+<section>
+<h2>Fair play</h2>
+<p>Flytz contains no cheats and does not bypass anti-cheat systems. Some servers restrict HUD mods, zoom or auto-sprint, so check the rules of each server.</p>
+</section>
+<section id="privacy">
+<h2>Sign-in and privacy</h2>
+<p>Sign-in happens on Microsoft’s own page, in your browser. Flytz never sees your password. An account that does not own Minecraft: Java Edition cannot start the game, and there is no offline mode.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">What</th><th scope="col">How Flytz handles it</th></tr></thead>
+<tbody>
+<tr><th scope="row">Sign-in</th><td>Microsoft OAuth 2.0 authorization code flow with PKCE, then Xbox Live and <code>api.minecraftservices.com</code></td></tr>
+<tr><th scope="row">Profile data read</th><td>Minecraft name, UUID, skin and the Xbox user ID needed to start the game</td></tr>
+<tr><th scope="row">Session tokens</th><td>Encrypted on your computer with Windows DPAPI, or with a key kept in the macOS Keychain. They are sent only to Microsoft, Xbox and Minecraft services.</td></tr>
+<tr><th scope="row">Flytz servers</th><td>None. Flytz has no server of its own and collects no usage data.</td></tr>
+<tr><th scope="row">Your data</th><td>Stored on your computer in <code>%APPDATA%\.flytz</code>, or <code>~/Library/Application Support/.flytz</code> on a Mac. Remove an account in the launcher to delete its tokens.</td></tr>
+</tbody></table></div>
+</section>
+</main>
+<footer><div class="wrap"><p><strong>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</strong></p><p>Minecraft is a trademark of Microsoft. Mods shown in screenshots belong to their authors. Font: DM Sans, SIL Open Font License 1.1.</p></div></footer>
+</body>
+</html>

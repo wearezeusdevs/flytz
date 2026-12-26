@@ -1,0 +1,7 @@
+Version de Flytz du pack personnel « Packperso », basé sur CozyUI+ (Fogg05, GPL 3.0), modifié par Zeus, et sur les textures PainPVP de Zeus (LICENSE_of_PainPVP.txt).
+
+Changements du 24 décembre 2026 :
+- textures d'anciens noms renommées pour Minecraft 1.21.11, armures, soleil et lune compris ;
+- fichiers que Minecraft 1.21.11 ne lit pas retirés ;
+- pages de caractères chinois et coréens retirées, le jeu utilise les siennes ;
+- images recompressées sans perte ; seaux animés réduits à 256 pixels.
