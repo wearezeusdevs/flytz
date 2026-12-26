@@ -10,7 +10,7 @@ Launcher et mod client gratuits pour Minecraft: Java Edition, sous Windows et ma
 
 - Connexion Microsoft officielle, avec plusieurs comptes. Il faut un compte qui possède Minecraft: Java Edition.
 - Trois styles au premier lancement : Performance, Confort ou Beauté.
-- Recherche et installation de mods, packs de ressources et shaders depuis Modrinth et CurseForge. CurseForge exige une clé personnelle gratuite.
+- Recherche et installation de mods, packs de ressources et shaders depuis Modrinth et CurseForge. CurseForge exige une clé API, à demander à CurseForge.
 - En jeu, pour Minecraft 1.21.11 : HUD déplaçable, viseur, zoom, points de repère, profils PvP, Faction, BedWars, Survie et Créatif.
 - Capes, ailes, coiffes, pets, emotes et traînées, visibles seulement par toi. Aucun cosmétique n'est vendu.
 
@@ -18,9 +18,9 @@ Launcher et mod client gratuits pour Minecraft: Java Edition, sous Windows et ma
 
 ## Installer
 
-**Windows** : lance `Flytz-Setup-2.12.0.exe`, ou extrais `Flytz-2.12.0-windows.zip` et ouvre `Flytz.exe`. Java est inclus.
+**Windows** : lance `Flytz-Setup-2.12.1.exe`, ou extrais `Flytz-2.12.1-windows.zip` et ouvre `Flytz.exe`. Java est inclus.
 
-**Mac** (macOS 11 ou plus récent, puce Apple ou Intel) : extrais `Flytz-2.12.0-mac.zip` et suis `LISEZ-MOI.txt`.
+**Mac** (macOS 11 ou plus récent, puce Apple ou Intel) : extrais `Flytz-2.12.1-mac.zip` et suis `LISEZ-MOI.txt`.
 
 L'application n'est pas signée. Windows ou macOS peut donc afficher un avertissement à la première ouverture. Ne continue que si le fichier vient de la page Releases de ce dépôt. `SHA256SUMS.txt` permet de vérifier les fichiers.
 
