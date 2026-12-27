@@ -12,16 +12,16 @@ Launcher et mod client gratuits pour Minecraft: Java Edition, sous Windows et ma
 - Trois styles au premier lancement : Performance, Confort ou Beauté.
 - Recherche et installation de mods, packs de ressources et shaders depuis Modrinth et CurseForge. CurseForge exige une clé API, à demander à CurseForge.
 - Flytz déjà en place dans Minecraft 1.16.5, 1.20.1, 1.21.1, de 1.21.3 à 1.21.11 et de 26.1 à 26.4.1. Les autres versions se lancent sans Flytz.
-- En jeu : HUD déplaçable, viseur, zoom, points de repère avec guide de trajet, profils PvP, Faction, BedWars, Survie et Créatif.
+- En jeu : HUD déplaçable, viseur, zoom, carte et mini-carte, points de repère avec guide de trajet, profils PvP, Faction, BedWars, Survie et Créatif.
 - Capes, ailes, coiffes, pets, emotes et traînées, visibles seulement par toi. Aucun cosmétique n'est vendu.
 
 ![Menu des modules en jeu](docs/img/menu.webp)
 
 ## Installer
 
-**Windows** : lance `Flytz-Setup-2.14.0.exe`, ou extrais `Flytz-2.14.0-windows.zip` et ouvre `Flytz.exe`. Java est inclus.
+**Windows** : lance `Flytz-Setup-2.15.0.exe`, ou extrais `Flytz-2.15.0-windows.zip` et ouvre `Flytz.exe`. Java est inclus.
 
-**Mac** (macOS 11 ou plus récent, puce Apple ou Intel) : extrais `Flytz-2.14.0-mac.zip` et suis `LISEZ-MOI.txt`.
+**Mac** (macOS 11 ou plus récent, puce Apple ou Intel) : extrais `Flytz-2.15.0-mac.zip` et suis `LISEZ-MOI.txt`.
 
 L'application n'est pas signée. Windows ou macOS peut donc afficher un avertissement à la première ouverture. Ne continue que si le fichier vient de la page Releases de ce dépôt. `SHA256SUMS.txt` permet de vérifier les fichiers.
 
