@@ -19,9 +19,9 @@ Launcher et mod client gratuits pour Minecraft: Java Edition, sous Windows et ma
 
 ## Installer
 
-**Windows** : lance `Flytz-Setup-2.16.1.exe`, ou extrais `Flytz-2.16.1-windows.zip` et ouvre `Flytz.exe`. Java est inclus.
+**Windows** : lance `Flytz-Setup-2.16.2.exe`, ou extrais `Flytz-2.16.2-windows.zip` et ouvre `Flytz.exe`. Java est inclus.
 
-**Mac** (macOS 11 ou plus récent, puce Apple ou Intel) : extrais `Flytz-2.16.1-mac.zip` et suis `LISEZ-MOI.txt`.
+**Mac** (macOS 11 ou plus récent, puce Apple ou Intel) : extrais `Flytz-2.16.2-mac.zip` et suis `LISEZ-MOI.txt`.
 
 L'application n'est pas signée. Windows ou macOS peut donc afficher un avertissement à la première ouverture. Ne continue que si le fichier vient de la page Releases de ce dépôt. `SHA256SUMS.txt` permet de vérifier les fichiers.
 
