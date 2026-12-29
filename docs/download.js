@@ -1,5 +1,5 @@
 // Sur GitHub Pages, l'adresse de la page donne le dépôt : utilisateur.github.io/depot. Les fichiers viennent de sa Release.
-const VERSION = "2.16.2";
+const VERSION = "2.16.3";
 const owner = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i)?.[1];
 if (owner) {
   const folder = location.pathname.split("/")[1];
